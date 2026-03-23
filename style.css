@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  height: 100vh; 
+  display: flex;
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: flex-start;
+  background-color: #d86f6f;
+  font-family: Arial, sans-serif;
+}
+
+
+.container{
+
+  border: 30px;
+  width: 400px;
+  height: 600px;
+   border-color: black;
+   border-style: solid;
+  
+  
+  }
+
+  button{
+   display: flex;
+ 
+  flex-wrap: wrap; 
+  gap: 10px;
+  margin-top: 10px;
+    border-style:solid;
+    border-color: black;
+    border-radius: 10px;
+    margin: 10px auto; 
+  padding: 10px;
+    
+  }
+
+  #cancel{
+
+    background-color: aqua;
+  }
+
+  #num1 ,#num2{
+
+  display: block;
+  width: 80%;        
+  margin: 10px auto; 
+  padding: 20px;
+  text-align: center; 
+  font-size: 18px;
+  }
+
+
+  h1{
+            color: #3f3a3f;
+            text-align: center;
+            font-size: 50px;
+            font-family: 'Courier New', Courier, monospace;
+            text-align: start;
+             padding-top: 20px;
+  }
+
+
+  #result{
+  display: block;
+     margin: 10px auto; 
+  padding: 20px;
+  font-weight: bold;
+  text-align: center;
+  }
